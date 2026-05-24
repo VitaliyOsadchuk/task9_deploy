@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #3a5174;
+  color: rgb(210, 222, 232);
+  font-family: sans-serif;
+}
+
+.text-container {
+  text-align: center;
+}
+
+.text-container h1 {
+  margin: 0;
+  font-size: 8vw;
+}
+
+.text-container p {
+  margin: 0;
+  font-size: 2vw;
+}
